@@ -2,7 +2,7 @@
 
 **BENG 221: Mathematical Methods in Bioengineering, UC San Diego (Fall 2026) · Sakshi Mohta**
 
-I fit a 6-equation Michaelis–Menten model with a competitive inhibitor to time-course concentration data. I coded a Gauss–Newton least-squares fit to estimate the rate constants, checked which parameters the data can actually identify, and reported 95% confidence intervals for the ones it can.
+In this study, a Michaelis-Menten model of an enzyme–substrate reaction with a competitive inhibitor was analyzed using numerical approaches, including parameter estimation and sensitivity analysis. Six differential equations were derived for the concentrations of substrate, free enzyme, enzyme–substrate complex, product, inhibitor and enzyme–inhibitor complex. The equilibrium of the system without inhibitors was calculated and assessed by linearizing the equations around that equilibrium. The five rate constants were then estimated by fitting the model using Project_Inhibitor_Data.xlsx. Gauss–Newton algorithm, based on the least-squares method, was implemented for parameter optimization. A sensitivity analysis of the free enzyme equation was performed. Uncertainty was measured by computing 95% confidence intervals (CI) for each parameter. Finally, the model was nondimensionalized for all species and time scales. All the analyses were carried out using Python: numpy, scipy, sympy, libraries for statistical analysis, pandas and openpyxl for data extraction, and Matplotlib for data visualization.
 
 ---
 
