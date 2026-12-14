@@ -74,7 +74,7 @@ BENG_221/
 
 ```bash
 git clone https://github.com/enzyme-kinetics-parameter-estimation.git
-cd BENG_221
+cd enzyme-kinetics-parameter-estimation
 pip install -r requirements.txt
 jupyter notebook BENG_221_Project.ipynb
 ```
